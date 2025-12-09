@@ -1,0 +1,23 @@
+# Binaries (root only)
+/lanparty
+/lanparty.exe
+/lanparty-relay
+/lanparty-relay.exe
+
+# Windows DLL
+wintun.dll
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test
+*.test
+*.out
